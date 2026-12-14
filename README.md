@@ -1,12 +1,12 @@
 # Razorback
 
 <p align="center">
-  <img width="250" height="250" src="https://raw.githubusercontent.com/Cisco-Talos/razorback-api/main/logo.png" alt='The Razorback mascot'>
+  <img width="250" height="250" src="logo.png" alt="The Razorback mascot">
 </p>
 
 <p align="center">
-  Razorback® is an open source framework for an intelligence driven security solution.
-  malware & other malicious threats.
+  The Razorback C SDK provides librazorback_api for building and running
+  collectors, inspectors, and other components in the Razorback framework.
 </p>
 
 ## Installation Instructions
@@ -19,6 +19,7 @@ Install with default options and configuration:
 
 ```bash
 ## If using a git checkout (not required from release tarball).
+git submodule update --init --recursive
 ./autojunk.sh
 ./configure
 make
@@ -39,7 +40,6 @@ For all avaliable options see:
 
 Ubuntu focal:
 * automake
-* automake
 * autoconf
 * libtool
 * pkg-config
@@ -52,6 +52,10 @@ Ubuntu focal:
 * check - Unit testing framework (Required for testing, not runtime)
 * jv - JSON validator (Required for testing, not runtime)
     `go install github.com/santhosh-tekuri/jsonschema/cmd/jv@latest`
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development checks and
+[LICENSE](LICENSE) for the licensing terms. The repository retains the
+original notices for bundled upstream code.
 
 ## Library Initialization
 

@@ -1,3 +1,8 @@
+# Copyright (c) 2026 Cisco Systems, Inc. and its affiliates.
+#
+# Distributed under the terms in the LICENSE file at the root of
+# this repository.
+
 0   string	%PDF-   			PDF_FILE
 0	string	MZ					PE_FILE
 128	string	PE\000\000          PE_FILE
