@@ -20,3 +20,10 @@ EXTRA_DIST = LICENSE README.md SECURITY.md
 
 pkgconfigdir = $(libdir)/pkgconfig
 pkgconfig_DATA = razorback.pc
+
+EXTRA_DIST += \
+    CONTRIBUTING.md \
+    CODE_OF_CONDUCT.md \
+    scripts/check_license_headers.py \
+    scripts/license-header-exceptions.txt \
+    logo.png

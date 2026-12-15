@@ -1,0 +1,10 @@
+# Copyright (c) 2026 Cisco Systems, Inc. and its affiliates.
+#
+# Distributed under the terms in the LICENSE file at the root of
+# this repository.
+
+# Each entry is a repository-relative file with an inherited or generated
+# notice exception. Retain upstream notices and record the reason for additions.
+
+# Windows declarations for the inherited getopt implementation. See its adjacent upstream notice.
+win32/getopt.h
